@@ -1,0 +1,2 @@
+# SuperMarioOdysseyOnlineServer1
+Servidor
